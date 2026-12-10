@@ -8,8 +8,14 @@ description: Portfolio of Kannan Krishnan, a technology professional working acr
   <h1 id="intro-title">Building connections between <span>systems and people.</span></h1>
   <p class="hero-copy">
     I’m Kannan, a technology professional working across telecom, networking,cloud, GIS, and enterprise software. I enjoy turning complex infrastructure challenges into practical, dependable solutions.
+    </p>
+    <p class="hero-copy">
     •	Load performance testing initiatives for critical web applications using Apache JMeter. Consumed RESTful Web services provided by different vendors to submit the TRAFFIC STOP data.
+    </p>
+    <p class="hero-copy">
     •	Automation for Testing Performance and Stress Using Visual Studio Web Performance and Load Test cases.
+    </p>
+    <p class="hero-copy">
     •	Involved in development of AI as a Service using Tensorflow integration and built reusable code and libraries for future use.
 
   </p>
