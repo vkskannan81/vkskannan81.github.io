@@ -7,9 +7,11 @@ description: Portfolio of Kannan Krishnan, a technology professional working acr
   <p class="eyebrow">Telecom · Networks · Software</p>
   <h1 id="intro-title">Building connections between <span>systems and people.</span></h1>
   <p class="hero-copy">
-    I’m Kannan, a technology professional working across telecom, networking,
-    cloud, GIS, and enterprise software. I enjoy turning complex infrastructure
-    challenges into practical, dependable solutions.
+    I’m Kannan, a technology professional working across telecom, networking,cloud, GIS, and enterprise software. I enjoy turning complex infrastructure challenges into practical, dependable solutions.
+    •	Load performance testing initiatives for critical web applications using Apache JMeter. Consumed RESTful Web services provided by different vendors to submit the TRAFFIC STOP data.
+    •	Automation for Testing Performance and Stress Using Visual Studio Web Performance and Load Test cases.
+    •	Involved in development of AI as a Service using Tensorflow integration and built reusable code and libraries for future use.
+
   </p>
   <div class="actions">
     <a class="button primary" href="#work">Explore my work</a>
@@ -44,11 +46,11 @@ description: Portfolio of Kannan Krishnan, a technology professional working acr
       <a class="project-link" href="https://medium.com/@vkskans81/sim-register-key-generation-flow-using-akav1-with-milenage-algorithm-21617a697ef3" target="_blank" rel="noopener noreferrer">Read the project notes <span aria-hidden="true">↗</span></a>
     </article>
     <article class="card">
-      <h3>Enterprise and network systems</h3>
+      <h3>Deep Learning Frameworks For DIGITS using Docker platform</h3>
       <p>
-        Built and maintained solutions across telecom BSS/OSS, Network Management
-        Systems, application management, system integration, and enterprise platforms.
+        DIGITS displays the top 3 classifications and corresponding confidence values. DIGITS also provides visualizations and statistics about the weights and activation's of each layer in your network.
       </p>
+      <a class="project-link" href="https://medium.com/@vkskans81/deep-learning-frameworks-for-digits-using-docker-platform-6fab928e45ad" target="_blank" rel="noopener noreferrer">Read the project notes <span aria-hidden="true">↗</span></a>
     </article>
     <article class="card">
       <h3>GIS and web applications</h3>
@@ -56,7 +58,10 @@ description: Portfolio of Kannan Krishnan, a technology professional working acr
         Developed GIS services and web applications using ArcGIS, Oracle,
         Java, and J2EE technologies, with an emphasis on reliable data and
         accessible interfaces.
+        Coverage Checker and Network Status Checker:
+        Main Feature is will able to check to see what the coverage is like in your area and get live network updates to see if there is any planned maintenance in your area and able to check the coverage range of the 2G,3G and 4G Coverage with Outdoors and indoors areas.
       </p>
+      <a class="project-link" href="https://www.vodafone.co.uk/network/status-checker" target="_blank" rel="noopener noreferrer">Read the project notes <span aria-hidden="true">↗</span></a>
     </article>
   </div>
 </section>
@@ -89,6 +94,7 @@ description: Portfolio of Kannan Krishnan, a technology professional working acr
     <li>5G / OpenAirInterface</li>
     <li>Docker</li>
     <li>AWS</li>
+    <li>AWS Lambda</li>
     <li>OpenStack</li>
     <li>GIS / ArcGIS</li>
     <li>Java</li>
@@ -96,9 +102,11 @@ description: Portfolio of Kannan Krishnan, a technology professional working acr
     <li>REST APIs</li>
     <li>Microservices</li>
     <li>Jenkins / CI/CD</li>
-    <li>Playwright</li>
+    <li>JMeter</li>
     <li>Oracle / SQL</li>
     <li>Node.js</li>
+    <li>Amdocs 8.1</li>
+    <li>Amdocs ANN</li>
   </ul>
 </section>
 
